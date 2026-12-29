@@ -29,7 +29,7 @@ footer{margin-top:1.6rem}}
 <header><h1 id="judul"></h1><p id="ket"></p></header><ol id="peta"></ol><footer id="kaki"></footer></main>
 <script>
 /* Isi peta. Tambah pulau: isi "link" supaya terbuka. Tanpa link, pulau tampil gelap dengan tulisan Segera hadir.
-   "gambar" boleh: pohon, kitab, lentera, bintang, daun, hati. */
+   "gambar" boleh: pohon, kitab, lentera, bintang, daun, hati, rumah. */
 const PETA={
   "judul":"Petualangan Cahaya",
   "ket":"Pilih satu pulau, selesaikan misinya, dan nyalakan semua lampunya!",
@@ -38,11 +38,12 @@ const PETA={
     {"label":"Bab 6","nama":"Pulau At-Tin","topik":"Surah At-Tin","gambar":"pohon","link":"https://fiqriilmi-glitch.github.io/attin/"},
     {"label":"Bab 7","nama":"Pulau Empat Cahaya","topik":"Iman kepada Kitab Allah","gambar":"kitab","link":"https://fiqriilmi-glitch.github.io/empat-cahaya/"},
     {"label":"Bab 8","nama":"Pulau Tiga Hati","topik":"Akhlak terhadap Sesama","gambar":"hati","link":"https://fiqriilmi-glitch.github.io/tiga-hati/"},
-    {"label":"Bab 9","nama":"Pulau Rahasia","topik":"Salat Rawatib, Duha, dan Tahajud","gambar":"bintang","link":""},
+    {"label":"Bab 9","nama":"Pulau Rumah Cahaya","topik":"Salat Rawatib, Duha, dan Tahajud","gambar":"rumah","link":"https://fiqriilmi-glitch.github.io/rumah-cahaya/"},
     {"label":"Bab 10","nama":"Pulau Rahasia","topik":"Meneladani Nabi Muhammad saw.","gambar":"lentera","link":""}
   ]
 };
 const G={
+ rumah:'<path d="M-32 0V-34H32V0Z" fill="#fdf0d5"/><path d="M-42-32L0-70 42-32Z" fill="#b5533c"/><path d="M-7 0V-18Q0-27 7-18V0Z" fill="#6b4a2f"/><g fill="#f6c64f" stroke="#6b4a2f" stroke-width="2"><path d="M-25-10V-22Q-19-30-13-22V-10ZM25-10V-22Q19-30 13-22V-10Z"/><circle cy="-46" r="6"/></g>',
  hati:'<path d="M-4 0L-2-40H2L4 0Z" fill="#5d4433"/><path d="M0-34Q-26-34-32-46M0-34Q26-34 32-46M0-36V-60" stroke="#5d4433" stroke-width="4" fill="none"/><g stroke="#fff3d6" stroke-width="2.5"><path transform="translate(-34 -44)" d="M0 0C-26-16-16-38 0-25C16-38 26-16 0 0Z" fill="#e2726e"/><path transform="translate(34 -44)" d="M0 0C-26-16-16-38 0-25C16-38 26-16 0 0Z" fill="#5fa38f"/><path transform="translate(0 -58)" d="M0 0C-26-16-16-38 0-25C16-38 26-16 0 0Z" fill="#f6c64f"/></g>',
  pohon:'<path d="M-6 0Q-2-30-14-52L2-34 8-58 14 0Z" fill="#5d4433"/><g fill="#5f7a35"><circle cx="-18" cy="-58" r="20"/><circle cx="4" cy="-76" r="24"/><circle cx="26" cy="-58" r="20"/></g><g fill="#8a3f6d"><circle cx="-16" cy="-54" r="5"/><circle cx="6" cy="-66" r="5"/><circle cx="26" cy="-52" r="5"/></g>',
  kitab:'<path d="M-26 0L16-34 22-28-18 4ZM26 0L-16-34-22-28 18 4Z" fill="#7a5436"/><path d="M0-32Q-18-46-42-40V-70Q-18-76 0-62Q18-76 42-70V-40Q18-46 0-32Z" fill="#fdf6e6"/><path d="M0-62V-32M-34-60Q-18-64-7-55M-34-50Q-18-54-7-45M34-60Q18-64 7-55M34-50Q18-54 7-45" stroke="#b9a677" stroke-width="2.5" fill="none"/>',
